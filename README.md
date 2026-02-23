@@ -1,20 +1,26 @@
-# Despliegue en Hostinger (Node.js)
+# Arepa Paris Engine 🥐🥖🌮
 
-Este proyecto está preparado para ejecutarse en el entorno de Node.js de Hostinger.
+**Arepaparis** is a modern, healthy street food platform blending Colombian/Venezuelan traditions with Parisian elegance.
 
-## Pasos para la Instalación:
+## 🗼 Technical Stack
+- **Runtime**: Node.js (>=14.0.0)
+- **Framework**: Express.js
+- **Database**: MySQL (Hostinger Managed)
+- **Security**: Helmet.js & Prepared Statements (mysql2)
 
-1. **Subir Archivos**: Sube el contenido de la carpeta `/app` a tu servidor (puedes usar el Administrador de Archivos o Git).
-2. **HPanel**: Entra a tu panel de Hostinger -> Sección **Node.js**.
-3. **Configuración**:
-   - **App Directory**: `app` (o el nombre de la carpeta donde lo subiste).
+## 🛡️ Persistence & Privacy
+This engine is designed for **Hostinger Deployment**.
+- **No data holes**: All customer data is handled through prepared statements to prevent SQL Injection.
+- **Environment Isolation**: Database credentials must be set in the Hostinger hPanel Environment Variables.
+- **Persistent Storage**: Use the provided `database.sql` to initialize your tables in phpMyAdmin.
+
+## 📦 Hostinger Deployment
+1. **GitHub Sync**: Connect this repo to your Hostinger Node.js App.
+2. **hPanel Config**:
    - **App Entry Point**: `index.js`.
-4. **Instalar Dependencias**: Haz clic en el botón **"Run npm install"** dentro del panel de Hostinger.
-5. **Iniciar**: Haz clic en **"Start"**.
-
-## Desarrollo Local:
-1. `npm install`
-2. `npm run dev`
+   - **Environment Variables**: Add `DB_HOST`, `DB_NAME`, `DB_USER`, `DB_PASSWORD`.
+3. **Run Install**: Click "Run npm install" in the dashboard.
+4. **Start**: Click "Start" to launch the engine.
 
 ---
-*Preparado por El Plenipotenciario (Antigravity)*
+*Created by Antigravity (Advanced AI Coding Assistant)*
